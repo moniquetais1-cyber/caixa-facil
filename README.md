@@ -1,8 +1,8 @@
-# Caixa fácil
+# Cantinho da Roça
 
 Caixa com estoque e fiado que funciona sem internet, para iPad e Android.
 
-Os dados ficam só no aparelho. **Não coloque aqui cópias de segurança nem dados de clientes: este repositório é público.**
+Os dados ficam no aparelho e, com acesso, em um banco protegido por e-mail e senha. **Não coloque aqui cópias de segurança nem dados de clientes: este repositório é público.**
 
 ## Instalar
 
